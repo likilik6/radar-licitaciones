@@ -464,10 +464,10 @@
     "presupuesto_sin_iva": 18244775.7,
     "valor_estimado": 24326367.6,
     "fecha_fin_plazo": "2027-07-31",
-    "fecha_publicacion": "2026-10-29",
-    "fecha_actualizacion": "2026-11-18T14:41:41.083+01:00",
+    "fecha_publicacion": "2026-11-20",
+    "fecha_actualizacion": "2026-11-20T10:43:15.942+01:00",
     "primera_vez": "2026-06-25T09:04:28.410821",
-    "ultima_vez": "2026-11-30T16:21:31.659432",
+    "ultima_vez": "2026-12-01T23:05:58.255511",
     "num_expediente": "CE18196HO01/24"
   },
   "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/19071782": {
@@ -720,7 +720,7 @@
     "fecha_publicacion": "2026-06-15",
     "fecha_actualizacion": "2026-11-20T12:04:07.716+01:00",
     "primera_vez": "2026-06-25T09:04:28.410821",
-    "ultima_vez": "2026-11-30T16:21:31.659432",
+    "ultima_vez": "2026-12-01T23:05:58.255511",
     "num_expediente": "CSE/AH06/1101473538/26/PO"
   },
   "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/19295263": {
@@ -1665,7 +1665,7 @@
     "fecha_publicacion": "2026-07-03",
     "fecha_actualizacion": "2026-11-26T14:41:09.973+01:00",
     "primera_vez": "2026-07-06T10:30:31.860266",
-    "ultima_vez": "2026-11-30T16:21:31.659432",
+    "ultima_vez": "2026-12-01T23:05:58.255511",
     "num_expediente": "CO-OE-26-018"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19265760": {
@@ -1911,7 +1911,7 @@
     "fecha_publicacion": "2026-07-10",
     "fecha_actualizacion": "2026-11-27T10:13:39.918+01:00",
     "primera_vez": "2026-07-13T09:26:52.925864",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19337903": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19337903",
@@ -2620,7 +2620,7 @@
     "fecha_publicacion": "2026-07-22",
     "fecha_actualizacion": "2026-11-20T12:05:17.150+01:00",
     "primera_vez": "2026-07-30T08:28:46.435722",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19199281": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19199281",
@@ -2699,7 +2699,7 @@
     "fecha_publicacion": "2026-07-27",
     "fecha_actualizacion": "2026-11-27T09:44:29.537+01:00",
     "primera_vez": "2026-07-30T08:28:46.435722",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20153264": {
     "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20153264",
@@ -2888,7 +2888,7 @@
     "fecha_publicacion": "2026-08-03",
     "fecha_actualizacion": "2026-11-27T13:57:30.562+01:00",
     "primera_vez": "2026-08-04T08:44:03.149840",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20232959": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20232959",
@@ -2912,10 +2912,10 @@
     "presupuesto_sin_iva": 80000.0,
     "valor_estimado": 80000.0,
     "fecha_fin_plazo": "2026-08-17",
-    "fecha_publicacion": "2026-07-31",
-    "fecha_actualizacion": "2026-11-13T08:20:51.941+01:00",
+    "fecha_publicacion": "2026-11-30",
+    "fecha_actualizacion": "2026-11-30T15:08:51.215+01:00",
     "primera_vez": "2026-08-04T08:44:03.149840",
-    "ultima_vez": "2026-11-19T15:04:36.327287"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20233354": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20233354",
@@ -2988,7 +2988,7 @@
     "fecha_publicacion": "2026-07-31",
     "fecha_actualizacion": "2026-11-26T12:50:27.880+01:00",
     "primera_vez": "2026-08-04T08:44:03.149840",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19499583": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19499583",
@@ -3238,9 +3238,9 @@
     "valor_estimado": 8698754.81,
     "fecha_fin_plazo": "2025-09-29",
     "fecha_publicacion": "2025-08-29",
-    "fecha_actualizacion": "2026-11-18T13:26:11.995+01:00",
+    "fecha_actualizacion": "2026-11-24T14:11:19.332+01:00",
     "primera_vez": "2026-08-14T07:30:45.566798",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/11230328": {
     "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/11230328",
@@ -3304,7 +3304,7 @@
     "fecha_publicacion": "2026-10-01",
     "fecha_actualizacion": "2026-11-27T14:42:33.623+01:00",
     "primera_vez": "2026-08-14T11:28:59.155492",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20276210": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20276210",
@@ -3429,7 +3429,7 @@
     "fecha_publicacion": "2026-08-10",
     "fecha_actualizacion": "2026-11-26T09:15:07.369+01:00",
     "primera_vez": "2026-08-14T11:28:59.155492",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19994333": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19994333",
@@ -5460,9 +5460,9 @@
     "valor_estimado": 1063864.53,
     "fecha_fin_plazo": "2026-09-10",
     "fecha_publicacion": "2026-11-25",
-    "fecha_actualizacion": "2026-11-25T09:53:21.738+01:00",
+    "fecha_actualizacion": "2026-11-27T09:02:11.498+01:00",
     "primera_vez": "2026-08-14T11:28:59.155492",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20049994": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20049994",
@@ -5721,7 +5721,7 @@
     "fecha_publicacion": "2026-08-13",
     "fecha_actualizacion": "2026-11-20T13:42:02.627+01:00",
     "primera_vez": "2026-08-14T11:28:59.155492",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20018880": {
     "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20018880",
@@ -5903,7 +5903,7 @@
     "fecha_publicacion": "2026-04-07",
     "fecha_actualizacion": "2026-11-24T00:00:16.897+01:00",
     "primera_vez": "2026-08-14T11:28:59.155492",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20257500": {
     "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20257500",
@@ -7207,7 +7207,7 @@
     "fecha_publicacion": "2026-11-26",
     "fecha_actualizacion": "2026-11-26T08:05:45.628+01:00",
     "primera_vez": "2026-08-17T06:54:02.178190",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20232246": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20232246",
@@ -8683,7 +8683,7 @@
     "fecha_publicacion": "2026-08-20",
     "fecha_actualizacion": "2026-11-19T17:12:00.353+01:00",
     "primera_vez": "2026-08-21T06:45:22.368884",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/18223878": {
     "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/18223878",
@@ -8935,7 +8935,7 @@
     "fecha_publicacion": "2026-06-03",
     "fecha_actualizacion": "2026-11-27T14:24:46.254+01:00",
     "primera_vez": "2026-08-24T06:57:36.692906",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20233327": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20233327",
@@ -9039,7 +9039,7 @@
     "fecha_publicacion": "2026-08-20",
     "fecha_actualizacion": "2026-11-25T14:00:39.293+01:00",
     "primera_vez": "2026-08-24T06:57:36.692906",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/17474723": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/17474723",
@@ -10051,7 +10051,7 @@
     "fecha_publicacion": "2026-08-26",
     "fecha_actualizacion": "2026-11-26T13:35:59.417+01:00",
     "primera_vez": "2026-08-27T17:22:06.832200",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/18183431": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/18183431",
@@ -11861,7 +11861,7 @@
     "fecha_publicacion": "2026-07-14",
     "fecha_actualizacion": "2026-11-26T13:17:46.486+01:00",
     "primera_vez": "2026-09-08T10:42:20.735981",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19404009": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19404009",
@@ -12759,7 +12759,7 @@
     "fecha_publicacion": "2026-11-03",
     "fecha_actualizacion": "2026-11-26T14:24:58.810+01:00",
     "primera_vez": "2026-09-14T18:53:10.600830",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20416693": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20416693",
@@ -13145,7 +13145,7 @@
     "fecha_publicacion": "2026-09-14",
     "fecha_actualizacion": "2026-11-26T11:29:37.080+01:00",
     "primera_vez": "2026-09-14T18:53:10.600830",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20415858": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20415858",
@@ -13735,7 +13735,7 @@
     "fecha_publicacion": "2026-07-29",
     "fecha_actualizacion": "2026-11-20T14:42:20.988+01:00",
     "primera_vez": "2026-09-16T11:13:29.326900",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20430333": {
     "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20430333",
@@ -13757,9 +13757,9 @@
     "valor_estimado": 363000.0,
     "fecha_fin_plazo": "2026-10-26",
     "fecha_publicacion": "2026-09-15",
-    "fecha_actualizacion": "2026-11-18T16:56:25.934+01:00",
+    "fecha_actualizacion": "2026-11-23T09:26:03.033+01:00",
     "primera_vez": "2026-09-16T11:13:29.326900",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20430339": {
     "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20430339",
@@ -13807,7 +13807,7 @@
     "fecha_publicacion": "2026-09-09",
     "fecha_actualizacion": "2026-11-26T11:56:18.203+01:00",
     "primera_vez": "2026-09-16T11:13:29.326900",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19893596": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19893596",
@@ -14674,11 +14674,11 @@
     "presupuesto_con_iva": null,
     "presupuesto_sin_iva": 129263226.73,
     "valor_estimado": 292819135.76,
-    "fecha_fin_plazo": "2026-11-25",
-    "fecha_publicacion": "2026-10-30",
-    "fecha_actualizacion": "2026-11-18T14:41:37.412+01:00",
+    "fecha_fin_plazo": "2026-12-09",
+    "fecha_publicacion": "2026-11-24",
+    "fecha_actualizacion": "2026-11-24T14:41:45.779+01:00",
     "primera_vez": "2026-09-18T10:34:06.559471",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/11917718": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/11917718",
@@ -14778,7 +14778,7 @@
     "fecha_publicacion": "2026-09-18",
     "fecha_actualizacion": "2026-11-26T13:25:53.585+01:00",
     "primera_vez": "2026-09-21T10:56:07.987167",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20480462": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20480462",
@@ -14802,7 +14802,7 @@
     "fecha_publicacion": "2026-10-30",
     "fecha_actualizacion": "2026-11-25T14:55:57.764+01:00",
     "primera_vez": "2026-09-22T10:45:34.669825",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/18507670": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/18507670",
@@ -15002,7 +15002,7 @@
     "fecha_publicacion": "2026-09-04",
     "fecha_actualizacion": "2026-11-23T16:02:36.392+01:00",
     "primera_vez": "2026-09-22T10:45:34.669825",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/17551523": {
     "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/17551523",
@@ -15525,10 +15525,10 @@
     "presupuesto_sin_iva": 25611.97,
     "valor_estimado": 51223.93,
     "fecha_fin_plazo": "2026-09-14",
-    "fecha_publicacion": "2026-08-28",
-    "fecha_actualizacion": "2026-11-13T08:14:08.684+01:00",
+    "fecha_publicacion": "2026-11-30",
+    "fecha_actualizacion": "2026-11-30T15:17:42.967+01:00",
     "primera_vez": "2026-09-23T10:57:39.604545",
-    "ultima_vez": "2026-11-19T15:04:36.327287"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20493870": {
     "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20493870",
@@ -16014,7 +16014,7 @@
     "fecha_publicacion": "2026-09-02",
     "fecha_actualizacion": "2026-11-26T11:04:21.239+01:00",
     "primera_vez": "2026-09-23T19:44:21.734826",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20499479": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20499479",
@@ -16886,7 +16886,7 @@
     "fecha_publicacion": "2026-09-25",
     "fecha_actualizacion": "2026-11-27T08:56:43.671+01:00",
     "primera_vez": "2026-09-28T12:48:27.492359",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/16610908": {
     "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/16610908",
@@ -16994,7 +16994,7 @@
     "fecha_publicacion": "2026-11-09",
     "fecha_actualizacion": "2026-11-26T11:21:52.443+01:00",
     "primera_vez": "2026-09-28T12:48:27.492359",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14519952": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14519952",
@@ -17184,7 +17184,7 @@
     "fecha_publicacion": "2026-09-28",
     "fecha_actualizacion": "2026-11-27T14:35:02.912+01:00",
     "primera_vez": "2026-09-29T12:35:07.841723",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20571143": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20571143",
@@ -17966,7 +17966,7 @@
     "fecha_publicacion": "2026-10-02",
     "fecha_actualizacion": "2026-11-26T11:46:43.367+01:00",
     "primera_vez": "2026-09-29T12:35:07.841723",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20571582": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20571582",
@@ -18121,7 +18121,7 @@
     "fecha_publicacion": "2026-09-29",
     "fecha_actualizacion": "2026-11-26T08:56:30.349+01:00",
     "primera_vez": "2026-09-30T12:35:29.844363",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15745587": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15745587",
@@ -18797,7 +18797,7 @@
     "fecha_publicacion": "2026-09-30",
     "fecha_actualizacion": "2026-11-19T12:47:16.672+01:00",
     "primera_vez": "2026-10-01T12:42:41.220983",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20597812": {
     "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20597812",
@@ -19433,9 +19433,9 @@
     "valor_estimado": 56628.0,
     "fecha_fin_plazo": "2026-10-19",
     "fecha_publicacion": "2026-10-02",
-    "fecha_actualizacion": "2026-11-03T09:56:58.453+01:00",
+    "fecha_actualizacion": "2026-11-30T09:41:37.240+01:00",
     "primera_vez": "2026-10-05T13:15:01.940033",
-    "ultima_vez": "2026-11-13T13:52:59.521361"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20615391": {
     "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20615391",
@@ -19653,7 +19653,7 @@
     "fecha_publicacion": "2026-10-02",
     "fecha_actualizacion": "2026-11-26T13:43:33.838+01:00",
     "primera_vez": "2026-10-05T13:15:01.940033",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20611427": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20611427",
@@ -19777,7 +19777,7 @@
     "fecha_publicacion": "2026-10-05",
     "fecha_actualizacion": "2026-11-19T14:11:26.783+01:00",
     "primera_vez": "2026-10-06T12:58:13.552785",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/18154832": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/18154832",
@@ -19938,7 +19938,7 @@
     "fecha_publicacion": "2026-10-05",
     "fecha_actualizacion": "2026-11-26T14:55:15.786+01:00",
     "primera_vez": "2026-10-06T12:58:13.552785",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20622699": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20622699",
@@ -20334,7 +20334,7 @@
     "fecha_publicacion": "2026-10-07",
     "fecha_actualizacion": "2026-11-19T14:05:31.728+01:00",
     "primera_vez": "2026-10-08T12:30:25.762332",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20657683": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20657683",
@@ -20464,7 +20464,7 @@
     "fecha_publicacion": "2026-11-20",
     "fecha_actualizacion": "2026-11-26T09:16:51.750+01:00",
     "primera_vez": "2026-10-09T12:37:00.168943",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20657546": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20657546",
@@ -20489,9 +20489,9 @@
     "valor_estimado": 799264.64,
     "fecha_fin_plazo": "2026-11-10",
     "fecha_publicacion": "2026-10-08",
-    "fecha_actualizacion": "2026-11-23T09:02:47.939+01:00",
+    "fecha_actualizacion": "2026-11-30T09:27:43.748+01:00",
     "primera_vez": "2026-10-09T12:37:00.168943",
-    "ultima_vez": "2026-11-26T15:55:18.035443"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19886159": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19886159",
@@ -20645,7 +20645,7 @@
     "fecha_publicacion": "2026-11-25",
     "fecha_actualizacion": "2026-11-26T07:36:53.590+01:00",
     "primera_vez": "2026-10-09T12:37:00.168943",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/18135413": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/18135413",
@@ -20851,7 +20851,7 @@
     "fecha_publicacion": "2026-07-30",
     "fecha_actualizacion": "2026-11-26T12:53:39.904+01:00",
     "primera_vez": "2026-10-09T12:37:00.168943",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20659005": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20659005",
@@ -21177,7 +21177,7 @@
     "fecha_publicacion": "2026-10-15",
     "fecha_actualizacion": "2026-11-27T08:09:19.754+01:00",
     "primera_vez": "2026-10-12T13:24:41.331980",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20671058": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20671058",
@@ -21349,7 +21349,7 @@
     "fecha_publicacion": "2026-10-15",
     "fecha_actualizacion": "2026-11-20T14:42:32.806+01:00",
     "primera_vez": "2026-10-12T13:24:41.331980",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20673835": {
     "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20673835",
@@ -21397,7 +21397,7 @@
     "fecha_publicacion": "2026-10-16",
     "fecha_actualizacion": "2026-11-26T09:14:14.826+01:00",
     "primera_vez": "2026-10-14T10:56:16.426332",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20685190": {
     "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20685190",
@@ -21425,7 +21425,7 @@
     "fecha_publicacion": "2026-10-13",
     "fecha_actualizacion": "2026-11-26T14:05:30.080+01:00",
     "primera_vez": "2026-10-14T10:56:16.426332",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19067315": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19067315",
@@ -21500,7 +21500,7 @@
     "fecha_publicacion": "2026-10-13",
     "fecha_actualizacion": "2026-11-20T14:26:20.139+01:00",
     "primera_vez": "2026-10-14T10:56:16.426332",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14702899": {
     "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14702899",
@@ -21614,7 +21614,7 @@
     "fecha_publicacion": "2026-11-27",
     "fecha_actualizacion": "2026-11-27T14:54:57.735+01:00",
     "primera_vez": "2026-10-15T10:45:48.153328",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20689737": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20689737",
@@ -21914,9 +21914,9 @@
     "valor_estimado": 3545551.88,
     "fecha_fin_plazo": "2026-11-16",
     "fecha_publicacion": "2026-10-15",
-    "fecha_actualizacion": "2026-11-18T11:15:33.037+01:00",
+    "fecha_actualizacion": "2026-11-30T10:13:31.608+01:00",
     "primera_vez": "2026-10-16T09:01:22.559044",
-    "ultima_vez": "2026-11-23T16:42:02.976938"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20701543": {
     "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20701543",
@@ -22012,10 +22012,10 @@
     "presupuesto_sin_iva": 150000.0,
     "valor_estimado": 150000.0,
     "fecha_fin_plazo": "2026-10-30",
-    "fecha_publicacion": "2026-10-15",
-    "fecha_actualizacion": "2026-11-16T11:45:52.828+01:00",
+    "fecha_publicacion": "2026-11-30",
+    "fecha_actualizacion": "2026-11-30T13:19:35.716+01:00",
     "primera_vez": "2026-10-16T09:01:22.559044",
-    "ultima_vez": "2026-11-20T14:46:58.336026"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20697969": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20697969",
@@ -22131,7 +22131,7 @@
     "fecha_publicacion": "2026-11-25",
     "fecha_actualizacion": "2026-11-26T09:12:24.298+01:00",
     "primera_vez": "2026-10-19T11:41:41.653117",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20705510": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20705510",
@@ -22183,7 +22183,7 @@
     "fecha_publicacion": "2026-11-25",
     "fecha_actualizacion": "2026-11-26T11:25:46.961+01:00",
     "primera_vez": "2026-10-19T11:41:41.653117",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20709163": {
     "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20709163",
@@ -22309,7 +22309,7 @@
     "fecha_publicacion": "2026-05-12",
     "fecha_actualizacion": "2026-11-26T12:23:30.062+01:00",
     "primera_vez": "2026-10-20T10:49:54.757158",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14522672": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14522672",
@@ -22381,7 +22381,7 @@
     "fecha_publicacion": "2026-10-19",
     "fecha_actualizacion": "2026-11-26T11:09:46.821+01:00",
     "primera_vez": "2026-10-20T10:49:54.757158",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20715871": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20715871",
@@ -22427,10 +22427,10 @@
     "presupuesto_sin_iva": 43450.0,
     "valor_estimado": 43450.0,
     "fecha_fin_plazo": "2026-10-29",
-    "fecha_publicacion": "2026-10-19",
-    "fecha_actualizacion": "2026-10-19T10:45:45.689+02:00",
+    "fecha_publicacion": "2026-11-30",
+    "fecha_actualizacion": "2026-11-30T13:57:02.529+01:00",
     "primera_vez": "2026-10-20T10:49:54.757158",
-    "ultima_vez": "2026-10-22T11:08:57.611666"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20716148": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20716148",
@@ -22480,7 +22480,7 @@
     "fecha_publicacion": "2026-10-19",
     "fecha_actualizacion": "2026-11-19T15:41:10.583+01:00",
     "primera_vez": "2026-10-20T10:49:54.757158",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20463653": {
     "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20463653",
@@ -23019,7 +23019,7 @@
     "fecha_publicacion": "2026-10-22",
     "fecha_actualizacion": "2026-11-26T10:06:49.197+01:00",
     "primera_vez": "2026-10-23T11:03:48.939108",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20757354": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20757354",
@@ -23193,7 +23193,7 @@
     "fecha_publicacion": "2026-10-22",
     "fecha_actualizacion": "2026-11-21T00:25:57.405+01:00",
     "primera_vez": "2026-10-23T11:03:48.939108",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20767604": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20767604",
@@ -23337,7 +23337,7 @@
     "fecha_publicacion": "2026-10-23",
     "fecha_actualizacion": "2026-11-27T09:34:21.583+01:00",
     "primera_vez": "2026-10-26T12:33:26.451923",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20767947": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20767947",
@@ -23465,7 +23465,7 @@
     "fecha_publicacion": "2026-10-23",
     "fecha_actualizacion": "2026-11-26T18:01:21.152+01:00",
     "primera_vez": "2026-10-26T12:33:26.451923",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20777019": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20777019",
@@ -23612,7 +23612,7 @@
     "fecha_publicacion": "2026-10-23",
     "fecha_actualizacion": "2026-11-26T13:11:40.136+01:00",
     "primera_vez": "2026-10-26T12:33:26.451923",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20773465": {
     "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20773465",
@@ -23743,7 +23743,7 @@
     "fecha_publicacion": "2026-10-26",
     "fecha_actualizacion": "2026-11-26T13:23:53.691+01:00",
     "primera_vez": "2026-10-27T11:37:57.664952",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16304038": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16304038",
@@ -23838,9 +23838,9 @@
     "valor_estimado": 480000.0,
     "fecha_fin_plazo": "2026-11-30",
     "fecha_publicacion": "2026-10-26",
-    "fecha_actualizacion": "2026-10-26T11:56:00.027+01:00",
+    "fecha_actualizacion": "2026-12-01T00:25:51.537+01:00",
     "primera_vez": "2026-10-27T11:37:57.664952",
-    "ultima_vez": "2026-11-05T14:34:16.576925"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20787812": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20787812",
@@ -24501,7 +24501,7 @@
     "fecha_publicacion": "2026-10-28",
     "fecha_actualizacion": "2026-11-19T13:41:04.103+01:00",
     "primera_vez": "2026-10-29T13:11:22.410160",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19931148": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19931148",
@@ -24789,7 +24789,7 @@
     "fecha_publicacion": "2026-10-29",
     "fecha_actualizacion": "2026-11-27T12:59:39.102+01:00",
     "primera_vez": "2026-10-30T12:27:54.569707",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20810325": {
     "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20810325",
@@ -24963,7 +24963,7 @@
     "fecha_publicacion": "2026-10-29",
     "fecha_actualizacion": "2026-11-26T10:11:13.595+01:00",
     "primera_vez": "2026-10-30T12:27:54.569707",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20810454": {
     "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20810454",
@@ -25185,7 +25185,7 @@
     "fecha_publicacion": "2026-10-30",
     "fecha_actualizacion": "2026-11-27T14:46:28.599+01:00",
     "primera_vez": "2026-11-02T13:59:06.697443",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20819941": {
     "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20819941",
@@ -25289,7 +25289,7 @@
     "fecha_publicacion": "2026-11-02",
     "fecha_actualizacion": "2026-11-25T08:42:02.784+01:00",
     "primera_vez": "2026-11-03T13:41:09.676630",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15800707": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15800707",
@@ -25419,7 +25419,7 @@
     "fecha_publicacion": "2025-03-06",
     "fecha_actualizacion": "2026-11-25T14:07:01.923+01:00",
     "primera_vez": "2026-11-04T14:08:13.282926",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20828067": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20828067",
@@ -25445,7 +25445,7 @@
     "fecha_publicacion": "2026-11-03",
     "fecha_actualizacion": "2026-11-25T17:57:25.906+01:00",
     "primera_vez": "2026-11-04T14:08:13.282926",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20060617": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20060617",
@@ -26189,7 +26189,7 @@
     "fecha_publicacion": "2026-11-26",
     "fecha_actualizacion": "2026-11-26T09:57:11.395+01:00",
     "primera_vez": "2026-11-06T13:43:42.538129",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20845673": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20845673",
@@ -26288,7 +26288,7 @@
     "fecha_publicacion": "2026-11-05",
     "fecha_actualizacion": "2026-11-27T11:29:52.118+01:00",
     "primera_vez": "2026-11-06T13:43:42.538129",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/18324515": {
     "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/18324515",
@@ -26336,7 +26336,7 @@
     "fecha_publicacion": "2026-11-05",
     "fecha_actualizacion": "2026-11-20T15:12:41.850+01:00",
     "primera_vez": "2026-11-06T13:43:42.538129",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/18521525": {
     "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/18521525",
@@ -26551,7 +26551,7 @@
     "fecha_publicacion": "2026-11-06",
     "fecha_actualizacion": "2026-11-27T12:05:01.385+01:00",
     "primera_vez": "2026-11-09T14:28:20.151440",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20854030": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20854030",
@@ -26599,7 +26599,7 @@
     "fecha_publicacion": "2026-11-06",
     "fecha_actualizacion": "2026-11-27T09:51:05.695+01:00",
     "primera_vez": "2026-11-09T14:28:20.151440",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/18384910": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/18384910",
@@ -26647,7 +26647,7 @@
     "fecha_publicacion": "2026-11-06",
     "fecha_actualizacion": "2026-11-24T00:25:44.751+01:00",
     "primera_vez": "2026-11-09T14:28:20.151440",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20867222": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20867222",
@@ -26831,7 +26831,7 @@
     "fecha_publicacion": "2026-11-09",
     "fecha_actualizacion": "2026-11-24T14:41:35.523+01:00",
     "primera_vez": "2026-11-10T14:32:12.712019",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20867261": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20867261",
@@ -26971,7 +26971,7 @@
     "fecha_publicacion": "2026-11-09",
     "fecha_actualizacion": "2026-11-27T14:19:12.298+01:00",
     "primera_vez": "2026-11-10T14:32:12.712019",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20867587": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20867587",
@@ -27187,7 +27187,7 @@
     "fecha_publicacion": "2026-11-10",
     "fecha_actualizacion": "2026-11-27T11:02:42.660+01:00",
     "primera_vez": "2026-11-11T13:51:52.578695",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20877248": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20877248",
@@ -27212,7 +27212,7 @@
     "fecha_publicacion": "2026-11-10",
     "fecha_actualizacion": "2026-11-26T14:29:07.659+01:00",
     "primera_vez": "2026-11-11T13:51:52.578695",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20881303": {
     "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20881303",
@@ -27236,7 +27236,7 @@
     "fecha_publicacion": "2026-11-10",
     "fecha_actualizacion": "2026-11-20T11:11:58.692+01:00",
     "primera_vez": "2026-11-11T13:51:52.578695",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13060071": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13060071",
@@ -27326,10 +27326,10 @@
     "presupuesto_sin_iva": 27400.0,
     "valor_estimado": 54800.0,
     "fecha_fin_plazo": "2026-11-25",
-    "fecha_publicacion": "2026-11-11",
-    "fecha_actualizacion": "2026-11-11T17:32:17.195+01:00",
+    "fecha_publicacion": "2026-11-12",
+    "fecha_actualizacion": "2026-11-30T18:07:59.630+01:00",
     "primera_vez": "2026-11-12T14:30:51.546022",
-    "ultima_vez": "2026-11-17T15:29:03.692639"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20886964": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20886964",
@@ -27353,7 +27353,7 @@
     "fecha_publicacion": "2026-11-27",
     "fecha_actualizacion": "2026-11-27T11:59:02.665+01:00",
     "primera_vez": "2026-11-12T14:30:51.546022",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/18358629": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/18358629",
@@ -27487,7 +27487,7 @@
     "fecha_publicacion": "2026-11-11",
     "fecha_actualizacion": "2026-11-27T08:22:04.599+01:00",
     "primera_vez": "2026-11-12T14:30:51.546022",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20891237": {
     "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20891237",
@@ -27511,7 +27511,7 @@
     "fecha_publicacion": "2026-11-11",
     "fecha_actualizacion": "2026-11-26T00:25:54.110+01:00",
     "primera_vez": "2026-11-12T14:30:51.546022",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20887011": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20887011",
@@ -27688,7 +27688,7 @@
     "fecha_publicacion": "2026-11-12",
     "fecha_actualizacion": "2026-11-25T14:42:09.059+01:00",
     "primera_vez": "2026-11-13T13:52:59.521361",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/17540925": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/17540925",
@@ -27837,7 +27837,7 @@
     "fecha_publicacion": "2026-11-12",
     "fecha_actualizacion": "2026-11-23T08:55:55.040+01:00",
     "primera_vez": "2026-11-13T13:52:59.521361",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20906353": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20906353",
@@ -27979,7 +27979,7 @@
     "fecha_publicacion": "2026-11-13",
     "fecha_actualizacion": "2026-11-26T11:49:05.598+01:00",
     "primera_vez": "2026-11-16T14:31:05.850545",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/18009710": {
     "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/18009710",
@@ -28230,9 +28230,9 @@
     "valor_estimado": 99214.0,
     "fecha_fin_plazo": "2025-01-13",
     "fecha_publicacion": "2024-12-26",
-    "fecha_actualizacion": "2026-11-17T10:13:56.657+01:00",
+    "fecha_actualizacion": "2026-11-30T08:19:05.277+01:00",
     "primera_vez": "2026-11-18T14:53:49.115503",
-    "ultima_vez": "2026-11-20T14:46:58.336026"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20934993": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20934993",
@@ -28400,9 +28400,9 @@
     "valor_estimado": 1377205.2,
     "fecha_fin_plazo": "2026-04-01",
     "fecha_publicacion": "2026-03-03",
-    "fecha_actualizacion": "2026-11-16T09:11:45.639+01:00",
+    "fecha_actualizacion": "2026-11-30T10:28:39.821+01:00",
     "primera_vez": "2026-11-18T14:53:49.115503",
-    "ultima_vez": "2026-11-19T15:04:36.327287"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20934593": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20934593",
@@ -28551,7 +28551,7 @@
     "fecha_publicacion": "2026-11-16",
     "fecha_actualizacion": "2026-11-26T13:43:53.070+01:00",
     "primera_vez": "2026-11-18T14:53:49.115503",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20957035": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20957035",
@@ -28698,9 +28698,9 @@
     "valor_estimado": 33300.0,
     "fecha_fin_plazo": "2026-12-03",
     "fecha_publicacion": "2026-11-19",
-    "fecha_actualizacion": "2026-11-19T12:41:54.206+01:00",
+    "fecha_actualizacion": "2026-11-24T16:25:51.191+01:00",
     "primera_vez": "2026-11-20T14:46:58.336026",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/17783334": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/17783334",
@@ -28850,7 +28850,7 @@
     "fecha_publicacion": "2026-11-18",
     "fecha_actualizacion": "2026-11-26T08:51:02.332+01:00",
     "primera_vez": "2026-11-20T14:46:58.336026",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/17852173": {
     "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/17852173",
@@ -28874,7 +28874,7 @@
     "fecha_publicacion": "2025-09-09",
     "fecha_actualizacion": "2026-11-19T12:46:19.000+01:00",
     "primera_vez": "2026-11-20T14:46:58.336026",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/18481363": {
     "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/18481363",
@@ -29042,7 +29042,7 @@
     "fecha_publicacion": "2026-11-19",
     "fecha_actualizacion": "2026-11-19T14:42:12.311+01:00",
     "primera_vez": "2026-11-20T14:46:58.336026",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20963350": {
     "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20963350",
@@ -29271,7 +29271,7 @@
     "fecha_publicacion": "2026-11-20",
     "fecha_actualizacion": "2026-11-20T12:42:00.600+01:00",
     "primera_vez": "2026-11-23T16:42:02.976938",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20983067": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20983067",
@@ -29355,7 +29355,7 @@
     "fecha_publicacion": "2026-06-19",
     "fecha_actualizacion": "2026-11-23T18:41:11.009+01:00",
     "primera_vez": "2026-11-24T16:27:10.284390",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20987197": {
     "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20987197",
@@ -29381,7 +29381,7 @@
     "fecha_publicacion": "2026-11-23",
     "fecha_actualizacion": "2026-11-23T12:02:10.058+01:00",
     "primera_vez": "2026-11-24T16:27:10.284390",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20982926": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20982926",
@@ -29680,7 +29680,7 @@
     "fecha_publicacion": "2026-11-23",
     "fecha_actualizacion": "2026-11-23T13:41:55.583+01:00",
     "primera_vez": "2026-11-24T16:27:10.284390",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/18472079": {
     "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/18472079",
@@ -29711,7 +29711,7 @@
     "fecha_publicacion": "2025-11-26",
     "fecha_actualizacion": "2026-11-25T12:06:23.851+01:00",
     "primera_vez": "2026-11-26T15:55:18.035443",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/19382929": {
     "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/19382929",
@@ -29735,7 +29735,7 @@
     "fecha_publicacion": "2026-04-01",
     "fecha_actualizacion": "2026-11-24T18:01:18.589+01:00",
     "primera_vez": "2026-11-26T15:55:18.035443",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997626": {
     "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997626",
@@ -29759,7 +29759,7 @@
     "fecha_publicacion": "2026-11-24",
     "fecha_actualizacion": "2026-11-24T14:41:43.466+01:00",
     "primera_vez": "2026-11-26T15:55:18.035443",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008200": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008200",
@@ -29783,7 +29783,7 @@
     "fecha_publicacion": "2026-11-26",
     "fecha_actualizacion": "2026-11-26T12:50:07.332+01:00",
     "primera_vez": "2026-11-26T20:43:19.381812",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009631": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009631",
@@ -29843,7 +29843,7 @@
     "fecha_publicacion": "2026-11-24",
     "fecha_actualizacion": "2026-11-26T12:55:13.768+01:00",
     "primera_vez": "2026-11-26T20:43:19.381812",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008192": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008192",
@@ -29878,7 +29878,7 @@
     "fecha_publicacion": "2026-11-26",
     "fecha_actualizacion": "2026-11-26T12:55:01.855+01:00",
     "primera_vez": "2026-11-26T20:43:19.381812",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13291772": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13291772",
@@ -29908,7 +29908,7 @@
     "fecha_publicacion": "2023-09-01",
     "fecha_actualizacion": "2026-11-26T12:13:46.969+01:00",
     "primera_vez": "2026-11-26T20:43:19.381812",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008284": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008284",
@@ -29933,7 +29933,7 @@
     "fecha_publicacion": "2026-11-26",
     "fecha_actualizacion": "2026-11-26T11:51:36.076+01:00",
     "primera_vez": "2026-11-26T20:43:19.381812",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008331": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008331",
@@ -29960,7 +29960,7 @@
     "fecha_publicacion": "2026-11-26",
     "fecha_actualizacion": "2026-11-26T11:23:44.530+01:00",
     "primera_vez": "2026-11-26T20:43:19.381812",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/17706997": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/17706997",
@@ -29987,7 +29987,7 @@
     "fecha_publicacion": "2025-08-06",
     "fecha_actualizacion": "2026-11-26T10:58:21.210+01:00",
     "primera_vez": "2026-11-26T20:43:19.381812",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/11494953": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/11494953",
@@ -30019,7 +30019,7 @@
     "fecha_publicacion": "2022-12-14",
     "fecha_actualizacion": "2026-11-26T10:47:09.563+01:00",
     "primera_vez": "2026-11-26T20:43:19.381812",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009785": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009785",
@@ -30092,7 +30092,7 @@
     "fecha_publicacion": "2026-11-26",
     "fecha_actualizacion": "2026-11-26T14:50:34.991+01:00",
     "primera_vez": "2026-11-26T20:43:19.381812",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21007989": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21007989",
@@ -30116,7 +30116,7 @@
     "fecha_publicacion": "2026-11-26",
     "fecha_actualizacion": "2026-11-26T14:34:55.549+01:00",
     "primera_vez": "2026-11-26T20:43:19.381812",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008088": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008088",
@@ -30145,7 +30145,7 @@
     "fecha_publicacion": "2026-11-26",
     "fecha_actualizacion": "2026-11-26T13:51:09.067+01:00",
     "primera_vez": "2026-11-26T20:43:19.381812",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008374": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008374",
@@ -30172,7 +30172,7 @@
     "fecha_publicacion": "2026-11-26",
     "fecha_actualizacion": "2026-11-26T10:46:00.650+01:00",
     "primera_vez": "2026-11-26T20:43:19.381812",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008542": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008542",
@@ -30197,7 +30197,7 @@
     "fecha_publicacion": "2026-11-26",
     "fecha_actualizacion": "2026-11-26T09:13:50.065+01:00",
     "primera_vez": "2026-11-26T20:43:19.381812",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008709": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008709",
@@ -30221,7 +30221,7 @@
     "fecha_publicacion": "2026-11-25",
     "fecha_actualizacion": "2026-11-25T15:11:18.100+01:00",
     "primera_vez": "2026-11-26T20:43:19.381812",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009063": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009063",
@@ -30324,7 +30324,7 @@
     "fecha_publicacion": "2026-11-26",
     "fecha_actualizacion": "2026-11-26T18:01:03.701+01:00",
     "primera_vez": "2026-11-27T14:39:53.105797",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21013106": {
     "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21013106",
@@ -30349,7 +30349,7 @@
     "fecha_publicacion": "2026-11-26",
     "fecha_actualizacion": "2026-11-26T06:00:25.224+01:00",
     "primera_vez": "2026-11-27T14:39:53.105797",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/13416245": {
     "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/13416245",
@@ -30373,7 +30373,7 @@
     "fecha_publicacion": "2023-10-25",
     "fecha_actualizacion": "2026-11-26T13:41:47.858+01:00",
     "primera_vez": "2026-11-27T14:39:53.105797",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21012999": {
     "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21012999",
@@ -30397,7 +30397,7 @@
     "fecha_publicacion": "2026-11-26",
     "fecha_actualizacion": "2026-11-26T12:25:58.452+01:00",
     "primera_vez": "2026-11-27T14:39:53.105797",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21017603": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21017603",
@@ -30421,7 +30421,7 @@
     "fecha_publicacion": "2026-11-27",
     "fecha_actualizacion": "2026-11-27T13:42:05.218+01:00",
     "primera_vez": "2026-11-30T16:21:31.659432",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21017581": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21017581",
@@ -30446,7 +30446,7 @@
     "fecha_publicacion": "2026-11-27",
     "fecha_actualizacion": "2026-11-27T13:55:12.654+01:00",
     "primera_vez": "2026-11-30T16:21:31.659432",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21017646": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21017646",
@@ -30472,7 +30472,7 @@
     "fecha_publicacion": "2026-11-27",
     "fecha_actualizacion": "2026-11-27T13:19:37.581+01:00",
     "primera_vez": "2026-11-30T16:21:31.659432",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21017719": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21017719",
@@ -30496,7 +30496,7 @@
     "fecha_publicacion": "2026-11-27",
     "fecha_actualizacion": "2026-11-27T12:43:31.616+01:00",
     "primera_vez": "2026-11-30T16:21:31.659432",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21018080": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21018080",
@@ -30525,7 +30525,7 @@
     "fecha_publicacion": "2026-11-27",
     "fecha_actualizacion": "2026-11-27T09:15:35.196+01:00",
     "primera_vez": "2026-11-30T16:21:31.659432",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21025335": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21025335",
@@ -30550,7 +30550,7 @@
     "fecha_publicacion": "2026-11-29",
     "fecha_actualizacion": "2026-11-29T18:34:52.670+01:00",
     "primera_vez": "2026-11-30T16:21:31.659432",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21025372": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21025372",
@@ -30576,7 +30576,7 @@
     "fecha_publicacion": "2026-11-29",
     "fecha_actualizacion": "2026-11-29T13:11:45.299+01:00",
     "primera_vez": "2026-11-30T16:21:31.659432",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19779575": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19779575",
@@ -30600,7 +30600,7 @@
     "fecha_publicacion": "2026-06-03",
     "fecha_actualizacion": "2026-11-27T14:52:14.714+01:00",
     "primera_vez": "2026-11-30T16:21:31.659432",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21018024": {
     "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21018024",
@@ -30624,7 +30624,7 @@
     "fecha_publicacion": "2026-11-27",
     "fecha_actualizacion": "2026-11-27T09:50:17.125+01:00",
     "primera_vez": "2026-11-30T16:21:31.659432",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21021327": {
     "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21021327",
@@ -30648,7 +30648,7 @@
     "fecha_publicacion": "2026-11-27",
     "fecha_actualizacion": "2026-11-27T15:56:15.422+01:00",
     "primera_vez": "2026-11-30T16:21:31.659432",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21021332": {
     "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21021332",
@@ -30672,7 +30672,7 @@
     "fecha_publicacion": "2026-11-27",
     "fecha_actualizacion": "2026-11-27T15:41:24.534+01:00",
     "primera_vez": "2026-11-30T16:21:31.659432",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   },
   "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21021472": {
     "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21021472",
@@ -30696,6 +30696,222 @@
     "fecha_publicacion": "2026-11-27",
     "fecha_actualizacion": "2026-11-27T11:00:19.368+01:00",
     "primera_vez": "2026-11-30T16:21:31.659432",
-    "ultima_vez": "2026-11-30T16:21:31.659432"
+    "ultima_vez": "2026-12-01T23:05:58.255511"
+  },
+  "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21030627": {
+    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21030627",
+    "titulo": "Contracte pel servei per la gestió de la monitorització de les dades de consums energètics i altres paràmetres dels equipaments municipals.",
+    "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/6b3d2419-93bd-4370-b4a9-9976b7490634/300954856",
+    "cpv": [
+      "71700000",
+      "72267000",
+      "72320000"
+    ],
+    "fuente": "agregadas",
+    "num_expediente": "AUM 2026 122",
+    "organismo": "Ajuntament de Sant Just Desvern",
+    "plataforma": "Generalitat de Catalunya",
+    "region": null,
+    "region_codigo": "ES511",
+    "categoria": "criticas",
+    "coincidencia": "CPV 71700000 (coincide con 71700000)",
+    "presupuesto_con_iva": null,
+    "presupuesto_sin_iva": 31059.0,
+    "valor_estimado": 62118.0,
+    "fecha_fin_plazo": "2026-12-18",
+    "fecha_publicacion": "2026-11-30",
+    "fecha_actualizacion": "2026-11-30T10:05:42.372+01:00",
+    "primera_vez": "2026-12-01T23:05:58.255511",
+    "ultima_vez": "2026-12-01T23:05:58.255511"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21026789": {
+    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21026789",
+    "titulo": "La presente licitación tiene por objeto la contratación con una Empresa externa en los diferentes lotes en los que se divide el contrato para ejecutar varios mantenimientos en las instalaciones del CRMF Imserso San Fernando, de acuerdo con el Pliego de Prescripciones Técnicas.",
+    "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=GDVhNnSNI%2FGGCFcHcNGIlQ%3D%3D",
+    "cpv": [
+      "50000000",
+      "45259000",
+      "50000000",
+      "50413200",
+      "50800000",
+      "50700000",
+      "50411000",
+      "50000000",
+      "50800000",
+      "50532400",
+      "50750000",
+      "50000000",
+      "90733000"
+    ],
+    "fuente": "estatal",
+    "num_expediente": "2026/00088S",
+    "organismo": "Dirección Gerente del Centro de Recuperación de Personas con Discapacidad Física (IMSERSO) Cádiz",
+    "plataforma": null,
+    "region": "Cádiz",
+    "region_codigo": "ES612",
+    "categoria": "a_revisar",
+    "coincidencia": "CPV 90733000 (coincide con 9073)",
+    "presupuesto_con_iva": 168556.04,
+    "presupuesto_sin_iva": 139302.52,
+    "valor_estimado": 139302.52,
+    "fecha_fin_plazo": "2026-12-15",
+    "fecha_publicacion": "2026-11-30",
+    "fecha_actualizacion": "2026-11-30T19:55:35.630+01:00",
+    "primera_vez": "2026-12-01T23:05:58.255511",
+    "ultima_vez": "2026-12-01T23:05:58.255511"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14456623": {
+    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14456623",
+    "titulo": "Servicio de apoyo técnico especializado durante la ejecución de las actuaciones sobre residuos de hidrocarburos y suelos contaminados en Arganda del Rey (Madrid) FASE 2.",
+    "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=hQjR6%2F9fJcedkQsA7ROvsg%3D%3D",
+    "cpv": [
+      "71356300",
+      "90732300",
+      "45112340",
+      "45112360"
+    ],
+    "fuente": "estatal",
+    "num_expediente": "TSA0076715",
+    "organismo": "Empresa de Transformación Agraria S.A.,S.M.E., M.P., (TRAGSA)",
+    "plataforma": null,
+    "region": "Madrid",
+    "region_codigo": "ES300",
+    "categoria": "a_revisar",
+    "coincidencia": "CPV 90732300 (coincide con 9073)",
+    "presupuesto_con_iva": 243750.04,
+    "presupuesto_sin_iva": 201446.31,
+    "valor_estimado": 201446.31,
+    "fecha_fin_plazo": "2024-02-12",
+    "fecha_publicacion": "2024-02-29",
+    "fecha_actualizacion": "2026-11-30T13:38:24.696+01:00",
+    "primera_vez": "2026-12-01T23:05:58.255511",
+    "ultima_vez": "2026-12-01T23:05:58.255511"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21027058": {
+    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21027058",
+    "titulo": "Servicio de Prevención y Control de Legionelosis en las instalaciones de los edificios de la Delegación Especial de la AEAT de Extremadura",
+    "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=UaC2o30YcFI2wEhQbcAqug%3D%3D",
+    "cpv": [
+      "90920000",
+      "90920000",
+      "90920000"
+    ],
+    "fuente": "estatal",
+    "num_expediente": "26B00105100",
+    "organismo": "Delegación Especial de la Agencia Tributaria en Extremadura",
+    "plataforma": null,
+    "region": "España",
+    "region_codigo": "ES",
+    "categoria": "a_revisar",
+    "coincidencia": "CPV 90920000 (coincide con 90920000)",
+    "presupuesto_con_iva": 23455.21,
+    "presupuesto_sin_iva": 19384.47,
+    "valor_estimado": 38768.94,
+    "fecha_fin_plazo": "2026-12-15",
+    "fecha_publicacion": "2026-11-30",
+    "fecha_actualizacion": "2026-11-30T13:12:21.512+01:00",
+    "primera_vez": "2026-12-01T23:05:58.255511",
+    "ultima_vez": "2026-12-01T23:05:58.255511"
+  },
+  "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21030670": {
+    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21030670",
+    "titulo": "Servicio de prevención y control de la Legionelosis en los edificios y instalaciones de titularidad municipal de Barberá del Vallés y la supervisión y auditoria de complimiento del mencionado servicio.",
+    "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/b7557419-c246-4c0c-8b91-82facc1ee97e/300950231",
+    "cpv": [
+      "90920000",
+      "90921000",
+      "79419000",
+      "71317000",
+      "71631000",
+      "71630000"
+    ],
+    "fuente": "agregadas",
+    "num_expediente": "N774260083",
+    "organismo": "Ajuntament de Barberà del Vallès",
+    "plataforma": "Generalitat de Catalunya",
+    "region": null,
+    "region_codigo": "ES511",
+    "categoria": "a_revisar",
+    "coincidencia": "CPV 90920000 (coincide con 90920000)",
+    "presupuesto_con_iva": null,
+    "presupuesto_sin_iva": 668860.8,
+    "valor_estimado": 1587453.24,
+    "fecha_fin_plazo": "2026-12-14",
+    "fecha_publicacion": "2026-11-30",
+    "fecha_actualizacion": "2026-11-30T06:00:53.542+01:00",
+    "primera_vez": "2026-12-01T23:05:58.255511",
+    "ultima_vez": "2026-12-01T23:05:58.255511"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15226658": {
+    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15226658",
+    "titulo": "Servicio para las actividades de monitorización del desempeño de sensores y calibración continua para la red EUSST.",
+    "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=L9%2F%2BuX%2FrWVCdkQsA7ROvsg%3D%3D",
+    "cpv": [
+      "71340000"
+    ],
+    "fuente": "estatal",
+    "num_expediente": "2024/00000050",
+    "organismo": "Dirección de la Agencia Espacial Española",
+    "plataforma": null,
+    "region": "Sevilla",
+    "region_codigo": "ES618",
+    "categoria": "pruebas",
+    "coincidencia": "palabra clave «monitorización»",
+    "presupuesto_con_iva": 1089556.96,
+    "presupuesto_sin_iva": 900460.3,
+    "valor_estimado": 1440736.48,
+    "fecha_fin_plazo": "2025-03-24",
+    "fecha_publicacion": "2025-03-12",
+    "fecha_actualizacion": "2026-11-30T13:14:05.876+01:00",
+    "primera_vez": "2026-12-01T23:05:58.255511",
+    "ultima_vez": "2026-12-01T23:05:58.255511"
+  },
+  "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21030522": {
+    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21030522",
+    "titulo": "cordoba 1er cbam becton dickinson paam 20/24 para suministro, de tracto sucesivo y precios unitarios, de material específico de ventilación y monitorización cardiorespiratoria (subgrupo 01.10 del catálogo s.a.s.), con disponibilidad de uso del equipamiento necesario, con destino a los centros que integran la central provincial de compras de córdoba.",
+    "enlace": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1039158",
+    "cpv": [
+      "33141000"
+    ],
+    "fuente": "agregadas",
+    "num_expediente": "CONTR 2026 0000400300",
+    "organismo": "Servicio Andaluz de Salud",
+    "plataforma": "Junta de Andalucía",
+    "region": null,
+    "region_codigo": "ES613",
+    "categoria": "pruebas",
+    "coincidencia": "palabra clave «monitorización»",
+    "presupuesto_con_iva": null,
+    "presupuesto_sin_iva": 66700.21,
+    "valor_estimado": 66700.21,
+    "fecha_fin_plazo": null,
+    "fecha_publicacion": "2026-11-30",
+    "fecha_actualizacion": "2026-11-30T13:42:28.578+01:00",
+    "primera_vez": "2026-12-01T23:05:58.255511",
+    "ultima_vez": "2026-12-01T23:05:58.255511"
+  },
+  "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/12628101": {
+    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/12628101",
+    "titulo": "Suministro de Monitorización Continua de Glucosa para Conexión a Bomba de Infusión de Insulina para el Hospital Universitario de Getafe.",
+    "enlace": "https://contratos-publicos.comunidad.madrid/contrato-publico/suministro-monitorizacion-continua-glucosa-conexion-bomba-infusion-insulina",
+    "cpv": [
+      "33140000"
+    ],
+    "fuente": "agregadas",
+    "num_expediente": "PAPC 2023-1-16",
+    "organismo": "Hospital Universitario de Getafe",
+    "plataforma": "Comunidad de Madrid",
+    "region": null,
+    "region_codigo": "ES300",
+    "categoria": "pruebas",
+    "coincidencia": "palabra clave «monitorización»",
+    "presupuesto_con_iva": null,
+    "presupuesto_sin_iva": 722392.88,
+    "valor_estimado": 1589264.34,
+    "fecha_fin_plazo": "2023-05-26",
+    "fecha_publicacion": "2023-04-26",
+    "fecha_actualizacion": "2026-11-30T09:56:32.856+01:00",
+    "primera_vez": "2026-12-01T23:05:58.255511",
+    "ultima_vez": "2026-12-01T23:05:58.255511"
   }
 }
